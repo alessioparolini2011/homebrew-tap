@@ -1,25 +1,25 @@
 class Pxray < Formula
   desc "A lightweight CLI tool to scan your code projects!"
   homepage "https://github.com/alessioparolini2011/pxray"
-  version "0.6.1"
+  version "0.8.7"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.6.1/pxray-aarch64-apple-darwin.tar.xz"
-      sha256 "08821cd920e1d6cfa228dbab2253abef9932a633ab2cd31adda66f12eef2f730"
+      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.8.7/pxray-aarch64-apple-darwin.tar.xz"
+      sha256 "ad0817dd6db17b0db46b132d11444145da9857b863142574345bb2a0eb89b236"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.6.1/pxray-x86_64-apple-darwin.tar.xz"
-      sha256 "8f653bba5732966d5b7e42ece52ce3c15bff782c53b3f8f1487d7ce6bfa0825e"
+      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.8.7/pxray-x86_64-apple-darwin.tar.xz"
+      sha256 "c0582447ad5d6c3d467f0fc713633a4a768b595813b35f660f32ea367407dc33"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.6.1/pxray-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a72565479cc74ab3e833f41cb61fe615c6781e86c5b1b8470c307641310ec27f"
+      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.8.7/pxray-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e78fdd9be2df8ee25d2187393598d65afed711bea734d75b23e4c53580b66214"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.6.1/pxray-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "99e4b899032d7171c5394a9145cdba2956f722060970a6251d749496f2a4b5df"
+      url "https://github.com/alessioparolini2011/pxray/releases/download/v0.8.7/pxray-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2b2b6bfa1db8e922fc1ba5d4c0be00e36860e0b717dd901da5911289b1f8e2ba"
     end
   end
   license "Apache-2.0"
